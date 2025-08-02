@@ -1,0 +1,25 @@
+name: Sully
+name: Sully
+name: 
+name: Gomez, Species: 
+name: Silly, Species: Turtle
+name: Sully, Species: Turtle
+name: Gomez, Species: Rabbit
+Species: , Name: Gomez, Medical Condition: good condition, Weight: overweight, Diet: grass, Feed Times: all day, Severity of dehydration: not dehydrated at all, Broken Bones? no broken bones, Type of Bedding: straw, Fur Color: red.
+Species: Turtle, Name: Sully, Medical Condition: excellent condition, Weight: 120 lbs, Diet: lots of fresh greens, Feed Times: all day, Severity of dehydration: not dehydrated, Broken Bones? injured shell, Type of Bedding: covered cove.
+Species: Opossum, Name: Potato, Medical Condition: Poor condition, Weight: 23 lbs, Diet: Salmon and vegetables, Feed Times: Three times a day, Severity of dehydration: Severely dehydrated, Broken Bones? Tail damaged, Type of Bedding: T-shirts.
+Species: Rabbit, Name: Triptee, Medical Condition: Excellent condition, Weight: 23 lbs, Diet: grasses, Feed Times: several times a day, Severity of dehydration: severely dehydrated, Broken Bones? no broken bones, Type of Bedding: straw, Fur Color: pink.
+Species: Bird, Name: Allistair, Medical Condition: pretty good condition, Weight: 10 labs, Diet: worms, grapes, Feed Times: 3 times a day, Severity of dehydration: not dehydrated, Broken Bones? broken wing, Type of Bedding: perch in enclosure.
+Species: Rabbit, Name: Silly, Medical Condition: good condition, Weight: 20 lbs, Diet: grass, Feed Times: all day, Severity of dehydration: dehydrated mildly, Broken Bones? no broken bones, Type of Bedding: straw, Fur Color: white.
+Species: Rabbit, Name: Sandy, Medical Condition: Good condition, Weight: 12 lbs, Diet: grass, Feed Times: all day, Severity of dehydration: not dehydrated, Broken Bones? no broken bones, Type of Bedding: straw, Fur Color: white.
+Species: Snake, Name: Damon, Medical Condition: Good, Weight: 12 lbs, Diet: One mouse a week, Feed Times: Once a week, Severity of dehydration: Dehydrated, Broken Bones? No broken bones, Type of Bedding: Earth.
+Species: Bird, Name: Owly, Medical Condition: Bad condition, Weight: 12 lbs, Diet: worms, Feed Times: twice a day, Severity of dehydration: severely dehydrated, Broken Bones? broken leg, Type of Bedding: quiet box.
+Species: Rabbit, Name: Gomez, Medical Condition: Good condition, Weight: overweight, Diet: grass, Feed Times: all day, Severity of dehydration: not dehydrated, Broken Bones? broken paw, Type of Bedding: straw, Fur Color: .
+Species: Rabbit, Name: Blinky, Medical Condition: Bad condition, Weight: underweight, Diet: grass, Feed Times: three times a day with bottle, Severity of dehydration: severely dehydrated, Broken Bones? no broken bones, Type of Bedding: straw, Fur Color: gray.
+Species: Rabbit, Name: Tweety, Medical Condition: Good condition, Weight: 12 lbs, Diet: grass, Feed Times: all day, Severity of dehydration: not dehydrated, Broken Bones? no broken bones, Type of Bedding: straw, Fur Color: brown.
+Species: Turtle, Name: Abigail, Medical Condition: Good condition, Weight: Underweight, Diet: green pepper, Feed Times: once a day, Severity of dehydration: not dehydrated, Broken Bones? broken shell, Type of Bedding: earth.
+Species: Bird, Name: Alistair, Medical Condition: OK condition, Weight: 12 lbs, Diet: worms and grapes, Feed Times: three times a day, Severity of dehydration: not dehydrated, Broken Bones? broken wing, Type of Bedding: perch.
+Species: Opossum, Name: Potato, Medical Condition: Bad condition, Weight: Underweight, Diet: salmon, protein, vegetables, Feed Times: twice a day, Severity of dehydration: severely dehydrated, Broken Bones? damaged tail, Type of Bedding: newspapers, t-shirt.
+Species: Rabbit, Name: Gomez, Medical Condition: Good condition, Weight: 10 lbs, Diet: grass, Feed Times: all day, Severity of dehydration: not dehydrated, Broken Bones? broken paw, Type of Bedding: straw, Fur Color: gray.
+Species: Raccoon, Name: Feisty, Medical Condition: Good condition, Weight: 13 lbs, Diet: everything, Feed Times: twice a day, Severity of dehydration: not dehydrated, Broken Bones? no broken bones, Type of Bedding: box.
+Species: Turtle, Name: Sully, Medical Condition: Good condition, Weight: Very heavy, Diet: fresh greens and grass, Feed Times: all day, Severity of dehydration: not dehydrated, Broken Bones? shell injured, Type of Bedding: covered cove.
